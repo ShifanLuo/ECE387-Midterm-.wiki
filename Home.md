@@ -11,4 +11,4 @@ Buzzer
 
 Wires
 ### 
-ECE387-Midterm-/TransmitterDag.png
+[[https://github.com/ShifanLuo/ECE387-Midterm-/blob/master/Transmitter.jpg]]
