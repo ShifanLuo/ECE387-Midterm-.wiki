@@ -10,5 +10,7 @@ NRF24L01 Chip
 Buzzer
 
 Wires
-### 
+### Transmitter
 [[https://github.com/ShifanLuo/ECE387-Midterm-/blob/master/Transmitter.jpg]]
+### Receiver
+[[https://github.com/ShifanLuo/ECE387-Midterm-/blob/master/Receiver.jpg]]
